@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Midnight Tab",
+  "version": "1.0",
+  "description": "极简午夜风个人启动页",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": [
+    "https://www.bing.com/"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": { "16": "logo.png", "48": "logo.png", "128": "logo.png" }
+  },
+  "icons": { "16": "logo.png", "48": "logo.png", "128": "logo.png" }
+}
